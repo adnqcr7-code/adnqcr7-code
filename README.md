@@ -12,6 +12,7 @@ I am an independent systems architect focused on turning agentic ideas into soft
 | [Kairos](https://github.com/adnqcr7-code/kairos) | A local AI-agent control plane | Skills-aware workflows, local data tools, configurable providers, and visible approval gates |
 | [Aion](https://github.com/adnqcr7-code/Aion) | A compact coding language model project | End-to-end model training and practical ML systems thinking |
 | [MCP Config Auditor](https://github.com/adnqcr7-code/mcp-config-auditor) | A local CLI for reviewing MCP configurations | Deterministic security checks for credentials, shell evaluation, remote transport, and permission bypasses |
+| [MCP Change Review](https://github.com/adnqcr7-code/mcp-change-review) | A local CLI for reviewing MCP configuration updates | Secret-safe change reports for new servers, command changes, permission expansions, and network-target changes |
 
 ## Principles
 
